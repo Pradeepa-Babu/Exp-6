@@ -1,35 +1,43 @@
 # Exp - 6 STUDENT ONLINE EXAM REGISTRATION SYSTEM
 
-# AIM:
-To implement the given STUDENT ONLINE EXAM REGISTRATION SYSTEM UML diagram
+# AIM : 
+To create UML diagrams for Student Online Exam Registration System.
 
-# SRS (Procedure):
-Exam Registration System is used in the effective registration of exams to all of the applicants. This system adopts a comprehensive approach to minimize the manual work and schedule resources, time in a coherent manner.
-The core of the system is to get the online registration form (with details such as name, address etc.,) filled by the applicant whose details are later verified by the Administrator.
-Then the applicant needs to pay the examination fees by the interface provided in the Exam Registration system. After the end of the due date for submitting the form, the information is in turn forwarded to the administrator's view.
-The applications are then processed based on the information given by the applicant, and any forfeiting identified can make the applicant liable to penalty as per the law.
-The administrator after successful confirmation, initiates the process to generate the hall tickets for the applicants. After successful generation of hall tickets, the system delivers the hall ticket to the applicants. The applicants can download the hall tickets finally in the end.
+# SRS (Procedure) :
+
+1. Step 1 - Open StarUML and start a new project.
+2. Step 2 - Name the project based on the system (e.g., ATM, Library).
+3. Step 3 - Identify actors and use cases from the system requirements.
+4. Step 4 - Choose and draw diagrams (Use Case, Class, Sequence, etc.).
+5. Step 5 - Add elements using the toolbox and connect them properly.
+6. Step 6 - Label all components clearly and meaningfully.
+7. Step 7 - Save and export diagrams as images or PDF.
 
 # DIAGRAMS:
-(upload all 6 diagrams)
 
-USE CASE
-<img width="936" height="792" alt="image" src="https://github.com/user-attachments/assets/23833a91-f771-4c43-b72e-824cead20109" />
+### DIAGRAM 1 - USE CASE
 
-CLASS DIAGRAM
-<img width="933" height="680" alt="image" src="https://github.com/user-attachments/assets/b1428c5a-639a-4533-95fc-93ea40232815" />
+![usecase](https://github.com/user-attachments/assets/7b8ff51a-71d9-4c4c-8bc9-bc2a43038a35)
 
-SEQUENCE DIAGRAM
-<img width="931" height="800" alt="image" src="https://github.com/user-attachments/assets/cf31b291-81eb-4a51-9cdd-ba48e4975830" />
+### DIAGRAM 2 - CLASS
 
-COMMUNICATION DIAGRAM
-<img width="932" height="802" alt="image" src="https://github.com/user-attachments/assets/97859746-cc1d-4ea3-adcf-e99e0301c04a" />
+![class](https://github.com/user-attachments/assets/3a0a9d28-7f80-4fbf-bc87-765837d5358d)
 
-ACTIVITY  DIAGRAM
-<img width="577" height="841" alt="image" src="https://github.com/user-attachments/assets/fb3991ad-6c79-4699-93bc-e20b27310b35" />
+### DIAGRAM 3 - ACTIVITY
 
-PACKAGE DIAGRAM
-<img width="774" height="663" alt="image" src="https://github.com/user-attachments/assets/c8add9cd-f064-48fa-a9d4-e97385fcd8bf" />
+![activity](https://github.com/user-attachments/assets/b3e6320e-9e70-4f1e-bc1a-a16b9111eb66)
+
+### DIAGRAM 4 - SEQUENCE
+
+![sequence](https://github.com/user-attachments/assets/aaf3d185-cb62-4ed7-9920-be87d7b613e6)
+
+### DIAGRAM 5 - PACKAGE
+
+![package](https://github.com/user-attachments/assets/77067891-485e-4da4-9bca-082f34c507f9)
+
+### DIAGRAM 6 - COMMUNICATION
+
+![communication](https://github.com/user-attachments/assets/f1f9b92e-9329-4385-b9f8-02be95d6bcef)
 
 # RESULT:
-Thus the given UML diagram is executed successfully.
+Thus, the Student Online Exam Registration System was created successfully.
